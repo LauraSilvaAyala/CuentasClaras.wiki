@@ -10,5 +10,5 @@ Cuando el usuario abre una actividad verá una pantalla de información de gasto
 Cuando el usuario ya no quiera seguir utilizando Cuentas Claras, podrá utilizar en cualquier momento una opción para salir de la aplicación.
 
 
-ACLARACIONES CON EL CLIENTE: 
+ACLARACIONES IMPORTANTES ADICIONALES: 
 
