@@ -11,4 +11,19 @@ Cuando el usuario ya no quiera seguir utilizando Cuentas Claras, podrá utilizar
 
 
 ACLARACIONES IMPORTANTES ADICIONALES: 
+(Tomadas del foro del curso)
 
+**¿Puede existir una actividad sin ningún viajero asociado?**
+R: Si. Yo puedo crear una actividad hoy por ejemplo, y mañana crear y asociarle viajeros.
+
+**¿Cuándo se crea una actividad por defecto queda asociado al usuario que creo esa actividad?**
+R: No, la actividad no tiene información del usuario que la creó.
+
+**¿Puede existir un gasto sin ninguna actividad y usuario asociado? **
+R: Un gasto está asociado a una actividad, y debe tener el concepto, su valor, el viajero que lo realizó y la fecha del gasto. Un gasto no puede existir si no está asociado a una actividad. Cuentas Claras no maneja usuarios, por lo cual un gasto no tiene usuarios asociados.
+
+**¿La actividad debe contar con un estado?, el cual al crearla seria activo, y al finalizar todos los registros, modificaciones y demás acciones, ¿se cambia el estado como terminada?**
+R: En el enunciado no se habla de un estado de la actividad, se habla de que una actividad se puede dar como terminada en algún momento.
+
+**¿Un gasto puede tener más de una un viajero? o ¿un gasto solo puede tener un viajero?**
+R: Un gasto tiene solo un viajero.
