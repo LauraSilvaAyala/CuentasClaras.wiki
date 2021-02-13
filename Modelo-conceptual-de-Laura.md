@@ -1,7 +1,7 @@
 ### Modelo conceptual de Laura
 
 
-![Modelo Conceptual de Laura](https://github.com/LauraSilvaAyala/ProyectoCuentasClarasLaura/blob/master/ProyectoSoftOne.jpeg)
+![Imagen del Modelo](https://github.com/LauraSilvaAyala/ProyectoCuentasClarasLaura/blob/master/ProyectoSoftOne.jpeg)
 
 ## Glosario de conceptos
 
