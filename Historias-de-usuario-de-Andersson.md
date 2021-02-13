@@ -5,7 +5,8 @@
 
 
 
-### Revisión
+### Revisión de Historias de usuario
+
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
 | Forma         | Cada historia se presenta en la forma "Como quisiera que para ".	"Las historias de usuario HU001, HU005, HU006, HU007 no tienen definida la forma : ""Como _**usuario **_ quisiera que _**funcionalidad**_ para _**propósito**_"". " | @LauraSilva |
