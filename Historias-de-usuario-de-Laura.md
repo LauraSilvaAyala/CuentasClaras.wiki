@@ -14,6 +14,8 @@
 | [HU<<AAA>>](HU<<AAA>>) | << Nombre >> | <<Descripción>> | @Usuario    |
 | [HU<<AAA>>](HU<<AAA>>) | << Nombre >> | <<Descripción>> | @Usuario    |
 | [HU<<AAA>>](HU<<AAA>>) | << Nombre >> | <<Descripción>> | @Usuario    |
+| [HU<<AAA>>](HU<<AAA>>) | << Nombre >> | <<Descripción>> | @Usuario    |
+| [HU<<AAA>>](HU<<AAA>>) | << Nombre >> | <<Descripción>> | @Usuario    |
 		
 		
 HU003	Abrir Actividad	Como usuario de Cuentas Claras quiero abrir una actividad para visualizar la informacion de esta cuando yo lo requiere.
