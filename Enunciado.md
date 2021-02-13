@@ -13,7 +13,7 @@ Cuando el usuario ya no quiera seguir utilizando Cuentas Claras, podrá utilizar
 ACLARACIONES IMPORTANTES ADICIONALES: 
 (Tomadas del foro del curso)
 
-**¿Puede existir una actividad sin ningún viajero asociado?**
+_**¿Puede existir una actividad sin ningún viajero asociado?**_
 R: Si. Yo puedo crear una actividad hoy por ejemplo, y mañana crear y asociarle viajeros.
 
 **¿Cuándo se crea una actividad por defecto queda asociado al usuario que creo esa actividad?**
