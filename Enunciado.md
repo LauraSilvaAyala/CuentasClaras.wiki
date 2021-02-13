@@ -25,8 +25,10 @@ _**¿Puede existir un gasto sin ninguna actividad y usuario asociado? **_
 
 R: Un gasto está asociado a una actividad, y debe tener el concepto, su valor, el viajero que lo realizó y la fecha del gasto. Un gasto no puede existir si no está asociado a una actividad. Cuentas Claras no maneja usuarios, por lo cual un gasto no tiene usuarios asociados.
 
-**¿La actividad debe contar con un estado?, el cual al crearla seria activo, y al finalizar todos los registros, modificaciones y demás acciones, ¿se cambia el estado como terminada?**
+_**¿La actividad debe contar con un estado?, el cual al crearla seria activo, y al finalizar todos los registros, modificaciones y demás acciones, ¿se cambia el estado como terminada?**_
+
 R: En el enunciado no se habla de un estado de la actividad, se habla de que una actividad se puede dar como terminada en algún momento.
 
-**¿Un gasto puede tener más de una un viajero? o ¿un gasto solo puede tener un viajero?**
+_**¿Un gasto puede tener más de una un viajero? o ¿un gasto solo puede tener un viajero?**_
+
 R: Un gasto tiene solo un viajero.
