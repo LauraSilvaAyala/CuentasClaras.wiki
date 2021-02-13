@@ -1,0 +1,20 @@
+#### Modelo Conceptual
+* Modelo conceptual de Andersson.
+* Modelo conceptual de Laura.
+* Modelo conceptual unificado.
+
+----------
+
+#### Historias de usuario 
+* Historias de usuario de Andersson.
+* Historias de usuario de Laura.
+* Historias de usuario unificadas
+
+----------
+
+#### Diseño 
+* Diseño UML de la solución.
+
+----------
+
+#### Glosario
