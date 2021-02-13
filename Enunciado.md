@@ -8,3 +8,7 @@ También en la pantalla principal, el usuario podrá acceder a una lista de viaj
 Cuando el usuario abre una actividad verá una pantalla de información de gastos asociados a esta, mostrando por cada gasto el concepto, su valor, el viajero que lo realizó y la fecha del gasto. La pantalla debe ofrecer opciones para para adicionar, editar o eliminar un gasto y para regresar a la pantalla principal. Igualmente, se ofrecen dos opciones de reportes. El primero es el reporte de cuánto ha gastado cada viajero en la actividad. El segundo divide equitativamente los gastos entre los viajeros y genera un reporte de compensaciones entre los viajeros. El proceso de compensación consiste en que todos los viajeros deben aportar la misma cantidad de dinero en la actividad, y que aquellos que aportaron menos deben compensar a quienes aportaron más para distribuir los gastos por partes iguales.
 
 Cuando el usuario ya no quiera seguir utilizando Cuentas Claras, podrá utilizar en cualquier momento una opción para salir de la aplicación.
+
+
+ACLARACIONES CON EL CLIENTE: 
+
