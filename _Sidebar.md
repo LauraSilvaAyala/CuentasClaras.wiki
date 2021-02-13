@@ -1,6 +1,6 @@
 #### Modelo Conceptual
 * [Modelo conceptual de Andersson.](Modelo-conceptual-de-Andersson)
-* Modelo conceptual de Laura.
+* [Modelo conceptual de Laura.](Modelo-conceptual-de-Laura)
 * Modelo conceptual unificado.
 
 ----------
