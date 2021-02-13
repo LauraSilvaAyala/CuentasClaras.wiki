@@ -8,7 +8,7 @@
 #### Historias de usuario 
 * [Historias de usuario de Andersson.](Historias-de-usuario-de-Andersson)
 * [Historias de usuario de Laura.](Historias-de-usuario-de-Laura)
-* Historias de usuario unificadas
+* [Historias de usuario unificadas](Historias-de-usuario-unificadas)
 
 ----------
 
