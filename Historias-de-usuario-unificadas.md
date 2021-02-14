@@ -16,5 +16,5 @@
 | [HU012](HU001) | Listar gastos por actividad|[Como]() usuario de Cuentas Claras [quiero]() listar todos los gastos que pertenecen a una actividad [para]()  conocer cuales son los que se encuentran disponibles para administrar y conocer el valor total en la actividad. | @   | 
 | [HU013](HU001) | Editar información del gasto| [Como]() usuario de Cuentas Claras [quiero]() editar la información de un gasto [para]() modificar la información de esta cuando se presente algún cambio o error en la misma. | @   | 
 | [HU014](HU001) | Eliminar gasto| [Como]() usuario de Cuentas Claras [quiero]() eliminar un gasto [para]()  poder eliminar información incorrecta/desactualizada sobre los gastos de una actividad y un viajero. | @   | 
-| [HU015](HU001) | Generar reporte de gastos por viajero| Descripción | @   | 
+| [HU015](HU001) | Generar reporte de gastos por viajero| [Como]() usuario de Cuentas Claras [quiero]()  generar un reporte que contenga la información de todos los gastos de un viajero por cada actividad [para]()  que los viajeros puedan visualizar cuanto han gastado en la actividad consultada. | @   | 
 | [HU016](HU001) | Generar reporte de compensación| Descripción | @   | 
