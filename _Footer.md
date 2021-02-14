@@ -8,12 +8,12 @@
 | Concepto     | Descripción       | Observaciones      |
 |------------- |-------------------|--------------------|
 | Actividad    | Representa las actividades a realizar  | Como eventos, Paseos, Paquetes turísticos, alimentación u otros|
-| Reporte         | Representa los reportes por actividad o compensatorio | |     
-| Gasto           | Representa los gastos por realizar una actividad | |
-| Viajero         | Representa los viajeros de una actividad         | |
-| actividad-gasto | Relaciona los gastos con las actividades de las cuales hacen parte, una actividad puede tener muchos gastos ||
-| actividad-viajero | Los viajeros con las actividades a las cuales pueden asistir., una actividad puede tener muchos viajeros ||
-| gasto-viajero | Relaciona los gastos con los viajeros, Un gasto solo puede estar asociado a un viajero, pero un viajero puede tener muchos gastos | |
+| Reporte         | Representa los reportes por actividad o compensatorio |  el reporte por compensatorio consiste en que la sumatoria de actividades debe ser igual entre todos los viajeros, ya que por actividad pueden variar, siempre que se compense en otra actividad el dinero faltante  |     
+| Gasto           | Representa los gastos por realizar actividad | |
+| Viajero         | Representa los viajeros que participan en una actividad         | |
+| actividadGasto | Relaciona los gastos con las actividades de las cuales hacen parte, una actividad puede tener muchos gastos ||
+| actividadViajero | Los viajeros con las actividades a las cuales pueden asistir., una actividad puede tener muchos viajeros ||
+| gastoViajero | Relaciona los gastos con los viajeros, Un gasto solo puede estar asociado a un viajero, pero un viajero puede tener muchos gastos | |
 
 
 			
