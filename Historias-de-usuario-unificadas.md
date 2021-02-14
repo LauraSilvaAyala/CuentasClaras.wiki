@@ -5,7 +5,7 @@
 | [HU001](HU001) | Añadir Actividad  | [_**Como**_]() usuario de Cuentas Claras [_**quiero**_]() añadir una nueva actividad [_**para**_]() que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva   @AnderssonAvila | 
 | [HU002](HU001) | Editar Actividad  | [Como]() usuario de Cuentas Claras [quiero]() editar una actividad [para]() modificar la información de esta cuando se presente algún cambio o error en la misma. | @   | 
 | [HU003](HU001) | Consultar detalle de actividad  | [Como]() usuario de Cuentas Claras [quiero]() abrir una actividad [para]() visualizar la información de nombre y demás detalles relevantes.de esta cuando yo lo requiere. | @   | 
-| [HU004](HU001) | Eliminar Actividad | Descripción | @   | 
+| [HU004](HU001) | Eliminar Actividad | Como usuario de Cuentas Claras quiero borrar una actividad para que esta actividad no aparezca en la lista de actividades a realizar como opción. | @   | 
 | [HU005](HU001) | Listar Viajeros | Descripción | @   | 
 | [HU006](HU001) | Listar Actividades | Descripción | @   | 
 | [HU007](HU001) | Añadir viajero  | Descripción | @   | 
