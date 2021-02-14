@@ -10,7 +10,7 @@
 | [HU006](HU001) | Listar Actividades | [Como]() usuario de Cuentas Claras [quiero]() listar las actividades [para]() conocer cuales son las que se encuentran disponibles para administrar. | @   | 
 | [HU007](HU001) | Añadir viajero  | [Como]() usuario de Cuentas Claras [quiero]() adicionar un viajero [para]() cuando una persona nueva se una a alguna actividad en especifico su información también pueda ser registrada y visualizada. | @   | 
 | [HU008](HU001) | Editar Información viajero  | [Como]() usuario de Cuentas Claras [quiero]() editar la información de un viajero [para]() poder actualizar su información en caso de ser necesario. | @   | 
-| [HU009](HU001) | Eliminar viajero | [Como]() usuario de Cuentas Claras [quiero]() eliminar un viajero [para]() que la información de este no aparezca en el sistema. | @   | 
+| [HU009](HU001) | Eliminar viajero | [Como]() usuario de Cuentas Claras [quiero]() eliminar un viajero [para]() que la información de este no aparezca en el sistema. | @LauraSilva    | 
 | [HU010](HU001) | Añadir viajero a una actividad | Descripción | @AnderssonAvila   | 
 | [HU011](HU001) | Añadir gasto a una actividad | [Como]() usuario de Cuentas Claras [quiero]()  agregar un gasto  a una actividad [para]()  asociarlo con una actividad y un viajero y así poder llevar el control de los gastos totales en una actividad. | @   | 
 | [HU012](HU001) | Listar gastos por actividad|[Como]() usuario de Cuentas Claras [quiero]() listar todos los gastos que pertenecen a una actividad [para]()  conocer cuales son los que se encuentran disponibles para administrar y conocer el valor total en la actividad. | @   | 
