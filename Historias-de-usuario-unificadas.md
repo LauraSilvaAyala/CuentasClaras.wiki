@@ -12,9 +12,9 @@
 | [HU008](HU001) | Editar Información viajero  | [Como]() usuario de Cuentas Claras [quiero]() editar la información de un viajero [para]() poder actualizar su información en caso de ser necesario. | @   | 
 | [HU009](HU001) | Eliminar viajero | [Como]() usuario de Cuentas Claras [quiero]() eliminar un viajero para que la información de este no aparezca en el sistema. | @   | 
 | [HU010](HU001) | Añadir viajero a una actividad | Descripción | @   | 
-| [HU011](HU001) | Añadir gasto a una actividad | [Como]() usuario de Cuentas Claras [quiero]()  agregar un gasto  a una actividad para asociarlo con una actividad y un viajero y así poder llevar el control de los gastos totales en una actividad. | @   | 
+| [HU011](HU001) | Añadir gasto a una actividad | [Como]() usuario de Cuentas Claras [quiero]()  agregar un gasto  a una actividad [para]()  asociarlo con una actividad y un viajero y así poder llevar el control de los gastos totales en una actividad. | @   | 
 | [HU012](HU001) | Listar gastos por actividad| Descripción | @   | 
 | [HU013](HU001) | Editar información del gasto| Descripción | @   | 
-| [HU014](HU001) | Eliminar gasto| Descripción | @   | 
+| [HU014](HU001) | Eliminar gasto| [Como]() usuario de Cuentas Claras [quiero]() eliminar un gasto [para]()  poder eliminar información incorrecta/desactualizada sobre los gastos de una actividad y un viajero. | @   | 
 | [HU015](HU001) | Generar reporte de gastos por viajero| Descripción | @   | 
 | [HU016](HU001) | Generar reporte de compensación| Descripción | @   | 
