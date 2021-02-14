@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Añadir Actividad  | [_**Como**_] usuario de Cuentas Claras _**quiero**_ añadir una nueva actividad _**para**_ que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva   @AnderssonAvila | 
+| [HU001](HU001) | Añadir Actividad  | [_**Como**_]() usuario de Cuentas Claras _**quiero**_ añadir una nueva actividad _**para**_ que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva   @AnderssonAvila | 
 | [HU002](HU001) | Editar Actividad  | Descripción | @   | 
 | [HU003](HU001) | Consultar detalle de actividad  | Descripción | @   | 
 | [HU004](HU001) | Eliminar Actividad | Descripción | @   | 
