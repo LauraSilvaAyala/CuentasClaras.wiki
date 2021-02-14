@@ -7,10 +7,10 @@
 | [HU003](HU001) | Consultar detalle de actividad  | [Como]() usuario de Cuentas Claras [quiero]() abrir una actividad [para]() visualizar la información de nombre y demás detalles relevantes.de esta cuando yo lo requiere. | @   | 
 | [HU004](HU001) | Eliminar Actividad | [Como]() usuario de Cuentas Claras [quiero]() borrar una actividad [para]() que esta actividad no aparezca en la lista de actividades a realizar como opción. | @   | 
 | [HU005](HU001) | Listar Viajeros | [Como]() usuario de Cuentas Claras [quiero]() listar los viajeros registrados [para]() poder visualizar fácilmente quienes participan en una actividad en especifico. | @   | 
-| [HU006](HU001) | Listar Actividades | Como]() usuario de Cuentas Claras [quiero]() listar las actividades para conocer cuales son las que se encuentran disponibles para adminitrar. | @   | 
-| [HU007](HU001) | Añadir viajero  | Descripción | @   | 
-| [HU008](HU001) | Editar Información viajero  | | @   | 
-| [HU009](HU001) | Eliminar viajero | Descripción | @   | 
+| [HU006](HU001) | Listar Actividades | [Como]() usuario de Cuentas Claras [quiero]() listar las actividades [para]() conocer cuales son las que se encuentran disponibles para administrar. | @   | 
+| [HU007](HU001) | Añadir viajero  | [Como]() usuario de Cuentas Claras [quiero]() adicionar un viajero [para]() cuando una persona nueva se una a alguna actividad en especifico su información también pueda ser registrada y visualizada. | @   | 
+| [HU008](HU001) | Editar Información viajero  | [Como]() usuario de Cuentas Claras [quiero]() editar la información de un viajero [para]() poder actualizar su información en caso de ser necesario. | @   | 
+| [HU009](HU001) | Eliminar viajero | [Como]() usuario de Cuentas Claras [quiero]() eliminar un viajero para que la información de este no aparezca en el sistema. | @   | 
 | [HU010](HU001) | Añadir viajero a una actividad | Descripción | @   | 
 | [HU011](HU001) | Añadir gasto a una actividad | Descripción | @   | 
 | [HU012](HU001) | Listar gastos por actividad| Descripción | @   | 
