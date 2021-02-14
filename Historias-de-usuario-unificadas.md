@@ -3,7 +3,7 @@
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
 | [HU001](HU001) | Añadir Actividad  | Descripción | @LauraSilva   @AnderssonAvila | 
-| [HU002](HU001) | Editar Actividad  | Descripción | @LauraSilva    | 
+| [HU002](HU001) | Editar Actividad  | Descripción | @   | 
 | [HU003](HU001) | Consultar detalle de actividad  | Descripción | @   | 
 | [HU004](HU001) | Eliminar Actividad | Descripción | @   | 
 | [HU005](HU001) | Listar Viajeros | Descripción | @   | 
