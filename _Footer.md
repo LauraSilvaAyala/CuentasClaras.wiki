@@ -8,6 +8,7 @@
 | Concepto     | Descripción       | Observaciones      |
 |------------- |-------------------|--------------------|
 | Actividad    | Representa las actividades a realizar  | Algunos ejemplos de ello pueden ser : eventos, paseos, paquetes turísticos, alimentación|
+| Reporte         | Representa los reportes por actividad o compensatorio | |     
 | Gasto           | Representa los gastos por realizar una actividad | |
 | Viajero         | Representa los viajeros de una actividad         | |
 | actividad-gasto | Relaciona los gastos con las actividades de las cuales hacen parte, una actividad puede tener muchos gastos ||
