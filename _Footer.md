@@ -13,8 +13,7 @@
 | Viajero         | Representa los viajeros que participan en una actividad         | |
 | actividadGasto | Relaciona los gastos con las actividades de las cuales hacen parte, una actividad puede tener muchos gastos ||
 | actividadViajero | Los viajeros con las actividades a las cuales pueden asistir., una actividad puede tener muchos viajeros ||
-| gastoViajero | Relaciona los gastos con los viajeros, Un gasto solo puede estar asociado a un viajero, pero un viajero puede tener muchos gastos | |
-
+| GastoViajero | Relaciona los gastos por viajero
 
 			
 		
