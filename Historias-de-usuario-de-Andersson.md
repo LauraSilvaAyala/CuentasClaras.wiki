@@ -24,4 +24,4 @@
 | Consistente   | En el listado de HU no se presentan contradicciones o inconsistencias entre historias.	El listado no presenta contradicciones o inconsistencias entre las historias. | @LauraSilva |
 | Independiente | "La historias de las lista son independientes entre sí, es decir se podrían desarrollar por separado." La mayoría de las historias cumplen con este ítem, con excepción de la historia (« HU003 ») Uso de la actividad -  donde se pueden evidenciar tres actividades como la de crear , editar y eliminar una actividad | @LauraSilva |
 
-### Cambios en base a las recomendaciones anteriores	
+### Cambios en base a la Revisión de Historias de usuario	
