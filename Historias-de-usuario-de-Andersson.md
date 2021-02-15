@@ -5,19 +5,20 @@
 |------------------------|--------------|-----------------|-------------|
 | [HU001](HU<<AAA>>) | Ver gasto por actividad | Yo como usuario quiero ver los gastos por Actividad para tener un control de mis gastos  | @Usuario    | 
 | [HU002](HU<<AAA>>) | Listado por actividades | Yo como usuario quiero ver un listado de actividades a las que estoy registrado para conocer las compensaciones que debo o me deben | @Usuario    | 
-| [HU003](HU<<AAA>>) | Uso de la actividad | Yo como usuario quiero abrir, terminar, editar y borrar una actividad para elegir las actividades en las que quiero participar | @Usuario    |
-| [HU004](HU<<AAA>>) | Uso de la actividad | Yo como usuario quiero abrir, terminar, editar y borrar una actividad para elegir las actividades en las que quiero participar | @Usuario    |
-| [HU005](HU<<AAA>>) | Uso de la actividad | Yo como usuario quiero abrir, terminar, editar y borrar una actividad para elegir las actividades en las que quiero participar | @Usuario    |
-| [HU006](HU<<AAA>>) | Creación de grupos| Yo como usuario quiero ver los usuarios existentes en la aplicación para agregarlos a un grupo y compartir gastos | @Usuario    |
-| [HU007](HU<<AAA>>) | Detalles gastos| Yo como usuario quiero ver el detalle de cada gasto por actividad como el concepto, valor, y nombre del viajero que la realizo y la fecha para reconocer o identificar la actividad | @Usuario    |
-| [HU008](HU<<AAA>>) | Reporte por viajero | Yo como usuario quiero ver cuánto he aportado por actividad para tener un control de mis gastos en cada actividad| @Usuario    |
-| [HU009](HU<<AAA>>) | Reporte Compensatorio | Yo como usuario quiero ver un reporte donde se muestre cuanto se han gastado mi compañeros y yo por actividad para tener un control de gasto por grupo de viajeros asociados a la actividad| @Usuario    |
-| [HU010](HU<<AAA>>) | Cerrar cuenta | Yo como usuario quiero que la aplicación solo se pueda cerrar si ninguno de los viajeros tiene deudas en alguna actividad para garantizar que todos lo viajeros no cierren cuentas con deudas | @Usuario    |
-| [HU011](HU<<AAA>>) |  Listar Viajeros existentes|          |@Usuario|
-| [HU012](HU<<AAA>>) | adicionar viajero |          |@Usuario|
-| [HU013](HU<<AAA>>) |   editar viajero|          |@Usuario|
-| [HU014](HU<<AAA>>) | salir de la aplicación |          |@Usuario|
-| [HU015](HU<<AAA>>) |  borrar viajero|          |@Usuario|
+| [HU003](HU<<AAA>>) | Abrir actividad| Yo como usuario quiero abrir una actividad para ver las actividades en las estoy participando | @Usuario    |
+| [HU004](HU<<AAA>>) | Editar una actividad | Yo como usuario quiero editar una actividad para poder modificar las actividades en las participo en caso de equivocarme en los detalles de la misma | @Usuario    |
+| [HU005](HU<<AAA>>) | Terminar la actividad | Yo como usuario quiero terminar una actividad, para poder actualizar el estado de la actividad y dejar activa solo cuando es necesario| @Usuario    |
+| [HU006](HU<<AAA>>) | Borrar actividad | Yo como usuario quiero borrar una actividad para eliminar la información innecesaria| @Usuario    |
+| [HU007](HU<<AAA>>) | Creación de grupos| Yo como usuario quiero ver los usuarios existentes en la aplicación para agregarlos a un grupo y compartir gastos | @Usuario    |
+| [HU008](HU<<AAA>>) | Detalles gastos| Yo como usuario quiero ver el detalle de cada gasto por actividad como el concepto, valor, y nombre del viajero que la realizo y la fecha para reconocer o identificar la actividad | @Usuario    |
+| [HU009](HU<<AAA>>) | Reporte por viajero | Yo como usuario quiero ver cuánto he aportado por actividad para tener un control de mis gastos en cada actividad| @Usuario    |
+| [HU010](HU<<AAA>>) | Reporte Compensatorio | Yo como usuario quiero ver un reporte donde se muestre cuanto se han gastado mi compañeros y yo por actividad para tener un control de gasto por grupo de viajeros asociados a la actividad| @Usuario    |
+| [HU011](HU<<AAA>>) | Cerrar cuenta | Yo como usuario quiero que la aplicación solo se pueda cerrar si ninguno de los viajeros tiene deudas en alguna actividad para garantizar que todos lo viajeros no cierren cuentas con deudas | @Usuario    |
+| [HU012](HU<<AAA>>) |  Listar Viajeros existentes|          |@Usuario|
+| [HU013](HU<<AAA>>) | adicionar viajero |          |@Usuario|
+| [HU014](HU<<AAA>>) |   editar viajero|          |@Usuario|
+| [HU015](HU<<AAA>>) | salir de la aplicación |          |@Usuario|
+| [HU016](HU<<AAA>>) |  borrar viajero|          |@Usuario|
 
 
 
