@@ -5,7 +5,7 @@
 
 | Concepto     | Descripción       | Observaciones      |
 |------------- |-------------------|--------------------|
-| Actividad    | Representa las actividades a realizar | las actividades pueden ser eventos, paseos, paquetes turísticos, alimentación|
+| Actividad    | Representa las actividades a realizar | las actividades pueden ser eventos, paseos, paquetes turísticos, alimentación entre otros|
 | Gasto           |Representa los gastos por realizar por una actividad | |
 | Viajero         | Representa los viajeros que realizan una determinada actividad         | |
 | viajeroActividad | El rol representa el grupo de viajeros que realiza una actividad ||
