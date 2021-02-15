@@ -24,7 +24,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Forma         | << Comentario >> | @AndersonAvila |
+| Forma         | Cumple totalmente con la forma "Como **usuario ** quisiera que funcionalidad para propósito"". "| @AndersonAvila |
 | Completo      | << Comentario >> | @AndersonAvila |
 | Consistente   | << Comentario >> | @AndersonAvila |
 | Independiente | << Comentario >> | @AndersonAvila |
