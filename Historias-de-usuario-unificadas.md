@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Añadir Actividad  | [Como]() usuario de Cuentas Claras [_quiero_]() añadir una nueva actividad [_para]() que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva | 
+| [HU001](HU001) | Añadir Actividad  | [Como]() usuario de Cuentas Claras [quiero]() añadir una nueva actividad [para]() que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva | 
 | [HU002](HU002) | Editar Actividad  | [Como]() usuario de Cuentas Claras [quiero]() editar una actividad [para]() modificar la información de esta cuando se presente algún cambio o error en la misma. | @AnderssonAvila    | 
 | [HU003](HU003) | Consultar detalle de actividad  | [Como]() usuario de Cuentas Claras [quiero]() abrir una actividad [para]() visualizar la información de nombre y demás detalles relevantes.de esta cuando yo lo requiere. | @LauraSilva *  | 
 | [HU004](HU004) | Eliminar Actividad | [Como]() usuario de Cuentas Claras [quiero]() borrar una actividad [para]() que esta actividad no aparezca en la lista de actividades a realizar como opción. | @AnderssonAvila   | 
