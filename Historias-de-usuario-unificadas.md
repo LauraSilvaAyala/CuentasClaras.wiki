@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Añadir Actividad  | [_**Como**_]() usuario de Cuentas Claras [_**quiero**_]() añadir una nueva actividad [_**para**_]() que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva | 
+| [HU001](HU001) | Añadir Actividad  | [_Como]() usuario de Cuentas Claras [_quiero_]() añadir una nueva actividad [_para]() que los viajeros puedan realizarlas y llevar un control para la gestión y administración de las mismas. | @LauraSilva | 
 | [HU002](HU002) | Editar Actividad  | [Como]() usuario de Cuentas Claras [quiero]() editar una actividad [para]() modificar la información de esta cuando se presente algún cambio o error en la misma. | @AnderssonAvila    | 
 | [HU003](HU003) | Consultar detalle de actividad  | [Como]() usuario de Cuentas Claras [quiero]() abrir una actividad [para]() visualizar la información de nombre y demás detalles relevantes.de esta cuando yo lo requiere. | @LauraSilva *  | 
 | [HU004](HU004) | Eliminar Actividad | [Como]() usuario de Cuentas Claras [quiero]() borrar una actividad [para]() que esta actividad no aparezca en la lista de actividades a realizar como opción. | @AnderssonAvila   | 
@@ -11,7 +11,7 @@
 | [HU007](HU007) | Añadir viajero  | [Como]() usuario de Cuentas Claras [quiero]() adicionar un viajero [para]() cuando una persona nueva se una a alguna actividad en especifico su información también pueda ser registrada y visualizada. | @LauraSilva   | 
 | [HU008](HU008) | Editar Información viajero  | [Como]() usuario de Cuentas Claras [quiero]() editar la información de un viajero [para]() poder actualizar su información en caso de ser necesario. | @AnderssonAvila   | 
 | [HU009](HU009) | Eliminar viajero | [Como]() usuario de Cuentas Claras [quiero]() eliminar un viajero [para]() que la información de este no aparezca en el sistema. | @LauraSilva    | 
-| [HU010](HU010) | Añadir viajero a una actividad | Yo como usuario [_**quiero**_]() agregar un viajero a la actividad escogida [_**para**_]() compartir gastos por actividad| @AnderssonAvila   | 
+| [HU010](HU010) | Añadir viajero a una actividad | Yo como usuario [_quiero]() agregar un viajero a la actividad escogida [para]() compartir gastos por actividad| @AnderssonAvila   | 
 | [HU011](HU011) | Añadir gasto a una actividad | [Como]() usuario de Cuentas Claras [quiero]()  agregar un gasto  a una actividad [para]()  asociarlo con una actividad y un viajero y así poder llevar el control de los gastos totales en una actividad. | @AnderssonAvila    | 
 | [HU012](HU012) | Listar gastos por actividad|[Como]() usuario de Cuentas Claras [quiero]() listar todos los gastos que pertenecen a una actividad [para]()  conocer cuales son los que se encuentran disponibles para administrar y conocer el valor total en la actividad. | @LauraSilva    | 
 | [HU013](HU013) | Editar información del gasto| [Como]() usuario de Cuentas Claras [quiero]() editar la información de un gasto [para]() modificar la información de esta cuando se presente algún cambio o error en la misma. | @LauraSilva    | 
