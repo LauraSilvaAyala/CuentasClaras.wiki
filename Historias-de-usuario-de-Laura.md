@@ -24,8 +24,8 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Forma         | Cumple totalmente con la forma "Como **usuario ** quisiera que funcionalidad para propósito"". "| @AndersonAvila |
-| Completo      | << Comentario >> | @AndersonAvila |
-| Consistente   | << Comentario >> | @AndersonAvila |
-| Independiente | << Comentario >> | @AndersonAvila |
+| Forma         | Cumple totalmente con la forma "Como **usuario ** quisiera que funcionalidad para **propósito**. "| @AndersonAvila |
+| Completo      | Cubre totalmente las funcionalidades solicitadas en el enunciado y contiene lo necesario para cumplir con el objetivo del producto solicitado. | @AndersonAvila |
+| Consistente   | Las historias son consistentes. Sin embargo la Historia de Usuario HU001 **crear cuenta** es de propósito general por esa razón su justificación también lo debería ser, ya que **llevar las cuentas de los gastos compartidos que realizan un grupo de viajeros**, es una funcionalidad especifica, de ser coherente significancia que las otras funcionalidades no serian necesarias y esa seria la única razón la que un usuario usaría la aplicación   | @AndersonAvila |
+| Independiente | "La historias de las lista son totalmente independientes entre sí, es decir se podrían desarrollar por separado." | @AndersonAvila |
 
