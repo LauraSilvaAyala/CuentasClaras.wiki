@@ -24,4 +24,19 @@
 | Consistente   | En el listado de HU no se presentan contradicciones o inconsistencias entre historias.	El listado no presenta contradicciones o inconsistencias entre las historias. | @LauraSilva |
 | Independiente | "La historias de las lista son independientes entre sí, es decir se podrían desarrollar por separado." La mayoría de las historias cumplen con este ítem, con excepción de la historia (« HU003 ») Uso de la actividad -  donde se pueden evidenciar tres actividades como la de crear , editar y eliminar una actividad | @LauraSilva |
 
-### Cambios en base a la Revisión de Historias de usuario	
+### Cambios en base a la Revisión de Historias de usuario
+
+### Lista de historias de usuario 
+
+| Identificador          | Nombre       | Descripción     | Responsable | 
+|------------------------|--------------|-----------------|-------------|
+| [HU001](HU<<AAA>>) | Ver gasto por actividad | Yo como usuario quiero ver los gastos por Actividad, pues es una razón por la que usaría la aplicación | @Usuario    | 
+| [HU002](HU<<AAA>>) | Listado por actividades | Yo como usuario quiero ver un listado de actividades a las que estoy registrado para conocer las compensaciones que debo o me deben | @Usuario    | 
+| [HU003](HU<<AAA>>) | Uso de la actividad | Yo como usuario quiero abrir, terminar, editar y borrar una actividad para elegir las actividades en las que quiero participar | @Usuario    |
+| [HU004](HU<<AAA>>) | Creación de grupos| Yo como usuario quiero ver los usuarios existentes en la aplicación para agregarlos a un grupo y compartir gastos | @Usuario    |
+| [HU005](HU<<AAA>>) | Detalles gastos| Yo como usuario quiero ver el detalle de cada gasto por actividad como el concepto, valor, y nombre del viajero que la realizo y la fecha pues es fundamental la aplicación | @Usuario    |
+| [HU006](HU<<AAA>>) | Reporte por viajero | Yo como usuario quiero ver cuánto he aportado por actividad | @Usuario    |
+| [HU007](HU<<AAA>>) | Reporte Compensatorio | Yo como usuario quiero ver un reporte donde se muestre cuanto se ha gastado mi compañeros y yo por actividad | @Usuario    |
+| [HU008](HU<<AAA>>) | Cerrar cuenta | Yo como usuario quiero que la aplicación solo se pueda cerrar si ninguno de los viajeros tiene deudas en alguna actividad para garantizar que todos lo viajeros no cierren cuentas con deudas | @Usuario    |
+
+	
