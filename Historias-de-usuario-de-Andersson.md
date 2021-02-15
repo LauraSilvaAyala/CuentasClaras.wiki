@@ -15,11 +15,11 @@
 | [HU010](HU<<AAA>>) | Reporte por viajero | Yo como usuario quiero ver cuánto he aportado por actividad para tener un control de mis gastos en cada actividad| @Usuario    |
 | [HU011](HU<<AAA>>) | Reporte Compensatorio | Yo como usuario quiero ver un reporte donde se muestre cuanto se han gastado mi compañeros y yo por actividad para tener un control de gasto por grupo de viajeros asociados a la actividad| @Usuario    |
 | [HU012](HU<<AAA>>) | Cerrar cuenta | Yo como usuario quiero que la aplicación solo se pueda cerrar si ninguno de los viajeros tiene deudas en alguna actividad para garantizar que todos lo viajeros no cierren cuentas con deudas | @Usuario    |
-| [HU013](HU<<AAA>>) |  Listar Viajeros existentes|          |@Usuario|
-| [HU014](HU<<AAA>>) | adicionar viajero |          |@Usuario|
-| [HU015](HU<<AAA>>) |   editar viajero|          |@Usuario|
-| [HU016](HU<<AAA>>) | salir de la aplicación |          |@Usuario|
-| [HU017](HU<<AAA>>) |  borrar viajero|          |@Usuario|
+| [HU013](HU<<AAA>>) |  Listar Viajeros existentes| Yo como usuario quiero Listar los viajeros existentes para conocer los viajeros que usan la aplicación SoftOne   |@Usuario|
+| [HU014](HU<<AAA>>) | adicionar viajero | Yo como usuario quiero agregar un viajero para realizar actividades con los usuarios de mi preferencia        |@Usuario|
+| [HU015](HU<<AAA>>) |   editar viajero| Yo como usuario quiero editar un viajero en caso de que cometa un error ingresando el nombre del viajero  para poder modificar o actualizar la información     |@Usuario|
+| [HU016](HU<<AAA>>) | salir de la aplicación |  Yo como usuario quiero salir de la aplicación para no dejar la sesión abierta en caso de no continuar usando la aplicación |@Usuario|
+| [HU017](HU<<AAA>>) |  borrar viajero| Yo como usuario quiero borrar el nombre del viajero con el cual no tenga actividades ni deudas asociadas para evitar información nombres de viajeros que no deseo en mis actividades |@Usuario|
 
 
 
