@@ -12,6 +12,10 @@
 | [HU007](HU<<AAA>>) | Reporte Compensatorio | Yo como usuario quiero ver un reporte donde se muestre cuanto se han gastado mi compañeros y yo por actividad para tener un control de gasto por grupo de viajeros asociados a la actividad| @Usuario    |
 | [HU008](HU<<AAA>>) | Cerrar cuenta | Yo como usuario quiero que la aplicación solo se pueda cerrar si ninguno de los viajeros tiene deudas en alguna actividad para garantizar que todos lo viajeros no cierren cuentas con deudas | @Usuario    |
 | [HU009](HU<<AAA>>) |  Listar Viajeros existentes|          |@Usuario|
+| [HU010](HU<<AAA>>) | adicionar viajero |          |@Usuario|
+| [HU011](HU<<AAA>>) |   editar viajero|          |@Usuario|
+| [HU012](HU<<AAA>>) | salir de la aplicación |          |@Usuario|
+| [HU009](HU<<AAA>>) |  borrar viajero|          |@Usuario|
 
 
 
