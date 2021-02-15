@@ -5,10 +5,10 @@
 
 | Concepto     | Descripción       | Observaciones      |
 |------------- |-------------------|--------------------|
-| Actividad    | Representa las actividades a realizar | las actividades pueden ser eventos, paseos, paquetes turísticos, alimentación entre otros|
+| Actividad    | Representa las actividades a realizar | Las actividades pueden ser eventos, paseos, paquetes turísticos, alimentación entre otros|
 | Gasto           |Representa los gastos por realizar por una actividad | |
 | Viajero         | Representa los viajeros que realizan una determinada actividad         | |
 | viajeroActividad | El rol representa el grupo de viajeros que realiza una actividad ||
 | gastoViajero | El rol relaciona los gastos con los viajeros, un gasto solo puede estar asociado a un viajero, pero un viajero puede tener muchos gastos ||
-| Reporte | (Interface) Contrato en cual establece los métodos abstractos para cada reporte (por actividad o por compensatorio) | |
+| Reporte | Esta Interface o contrato establece los métodos abstractos para cada reporte (por actividad o por compensatorio) | |
 
